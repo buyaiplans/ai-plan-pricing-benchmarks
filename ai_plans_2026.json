@@ -1,0 +1,30 @@
+{
+  "dataset": "AI Plan Pricing Benchmarks 2026",
+  "publisher": "BuyAIPlans.com",
+  "operator": "Digital Access Labs LLC (New Mexico, USA)",
+  "source_url": "https://buyaiplans.com/pricing",
+  "calculator_url": "https://buyaiplans.com/tools/ai-plan-cost-calculator",
+  "last_verified": "2026-12-24",
+  "currency": "USD",
+  "plans": [
+    { "provider": "OpenAI", "product": "ChatGPT", "tier": "Free", "monthly_usd": 0, "billing_note": "Baseline access with strict rate limits", "storage": "N/A", "quota_model": "Rolling cap" },
+    { "provider": "OpenAI", "product": "ChatGPT", "tier": "Plus", "monthly_usd": 20, "billing_note": "Core daily driver", "storage": "N/A", "quota_model": "Rolling multi-hour cap" },
+    { "provider": "OpenAI", "product": "ChatGPT", "tier": "Pro", "monthly_usd": 200, "billing_note": "Extended reasoning, Deep Research & Codex", "storage": "N/A", "quota_model": "Near-unrestricted flagship" },
+    { "provider": "Anthropic", "product": "Claude", "tier": "Free", "monthly_usd": 0, "billing_note": "Light daily testing", "storage": "N/A", "quota_model": "Rolling 5-hour window" },
+    { "provider": "Anthropic", "product": "Claude", "tier": "Pro", "monthly_usd": 20, "billing_note": "$17/mo billed annually", "storage": "N/A", "quota_model": "5x Free · 5-hour window" },
+    { "provider": "Anthropic", "product": "Claude", "tier": "Max 5x", "monthly_usd": 100, "billing_note": "Includes Claude Code priority capacity", "storage": "N/A", "quota_model": "5x Pro · 5-hour window" },
+    { "provider": "Anthropic", "product": "Claude", "tier": "Max 20x", "monthly_usd": 200, "billing_note": "Heavy Claude Code & agentic sessions", "storage": "N/A", "quota_model": "20x Pro · 5-hour window" },
+    { "provider": "Google", "product": "Google AI / Antigravity", "tier": "Starter (Free)", "monthly_usd": 0, "billing_note": "Weekly baseline coding limit", "storage": "15 GB", "quota_model": "Weekly reset" },
+    { "provider": "Google", "product": "Google AI / Antigravity", "tier": "Google AI Pro", "monthly_usd": 19.99, "billing_note": "Official retail Google One tier", "storage": "2 TB", "quota_model": "5-hour rolling (standard)" },
+    { "provider": "Google", "product": "Google AI / Antigravity", "tier": "Google AI Ultra", "monthly_usd": 249.99, "billing_note": "$124.99/mo launch offer first 3 months (verify at checkout)", "storage": "30 TB", "quota_model": "Highest 5-hour IDE cap (isolated) + 25,000 Flow credits/mo (shared Family)" },
+    { "provider": "Anysphere", "product": "Cursor", "tier": "Pro", "monthly_usd": 20, "billing_note": "Multi-model IDE (Claude, GPT, Gemini)", "storage": "N/A", "quota_model": "Fast requests + usage credits" },
+    { "provider": "GitHub", "product": "Copilot", "tier": "Pro", "monthly_usd": 10, "billing_note": "VS Code, JetBrains & PR integration", "storage": "N/A", "quota_model": "Monthly premium requests" },
+    { "provider": "GitHub", "product": "Copilot", "tier": "Pro+", "monthly_usd": 39, "billing_note": "Higher premium request allowance", "storage": "N/A", "quota_model": "Monthly premium requests" },
+    { "provider": "Midjourney", "product": "Midjourney", "tier": "Basic", "monthly_usd": 10, "billing_note": "3.3 Fast GPU hours/mo", "storage": "N/A", "quota_model": "Fast hours (no Relax)" },
+    { "provider": "Midjourney", "product": "Midjourney", "tier": "Standard", "monthly_usd": 30, "billing_note": "15 Fast hours + Unlimited Relax", "storage": "N/A", "quota_model": "Fast + Relax" },
+    { "provider": "Midjourney", "product": "Midjourney", "tier": "Pro", "monthly_usd": 60, "billing_note": "30 Fast hours + Stealth mode", "storage": "N/A", "quota_model": "Fast + Relax + Stealth" },
+    { "provider": "n8n", "product": "n8n", "tier": "Community Self-Host", "monthly_usd": 8, "billing_note": "Typical $5-$12/mo VPS estimate", "storage": "VPS disk", "quota_model": "Unlimited executions" },
+    { "provider": "n8n", "product": "n8n", "tier": "Cloud Starter", "monthly_usd": 22, "billing_note": "Approx. EUR 20/mo managed", "storage": "Managed", "quota_model": "2,500 executions/mo" },
+    { "provider": "n8n", "product": "n8n", "tier": "Cloud Pro", "monthly_usd": 55, "billing_note": "Approx. EUR 50/mo managed", "storage": "Managed", "quota_model": "10,000 executions/mo" }
+  ]
+}

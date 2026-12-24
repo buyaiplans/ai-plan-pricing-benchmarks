@@ -1,0 +1,20 @@
+provider,product,tier,monthly_usd,storage,quota_model,billing_note
+OpenAI,ChatGPT,Free,0,N/A,Rolling cap,Baseline access with strict rate limits
+OpenAI,ChatGPT,Plus,20,N/A,Rolling multi-hour cap,Core daily driver
+OpenAI,ChatGPT,Pro,200,N/A,Near-unrestricted flagship,"Extended reasoning, Deep Research & Codex"
+Anthropic,Claude,Free,0,N/A,Rolling 5-hour window,Light daily testing
+Anthropic,Claude,Pro,20,N/A,5x Free · 5-hour window,$17/mo billed annually
+Anthropic,Claude,Max 5x,100,N/A,5x Pro · 5-hour window,Includes Claude Code priority capacity
+Anthropic,Claude,Max 20x,200,N/A,20x Pro · 5-hour window,Heavy Claude Code & agentic sessions
+Google,Google AI / Antigravity,Starter (Free),0,15 GB,Weekly reset,Weekly baseline coding limit
+Google,Google AI / Antigravity,Google AI Pro,19.99,2 TB,5-hour rolling (standard),Official retail Google One tier
+Google,Google AI / Antigravity,Google AI Ultra,249.99,30 TB,"Highest 5-hour IDE cap (isolated) + 25,000 Flow credits/mo (shared Family)",$124.99/mo launch offer first 3 months (verify at checkout)
+Anysphere,Cursor,Pro,20,N/A,Fast requests + usage credits,"Multi-model IDE (Claude, GPT, Gemini)"
+GitHub,Copilot,Pro,10,N/A,Monthly premium requests,"VS Code, JetBrains & PR integration"
+GitHub,Copilot,Pro+,39,N/A,Monthly premium requests,Higher premium request allowance
+Midjourney,Midjourney,Basic,10,N/A,Fast hours (no Relax),3.3 Fast GPU hours/mo
+Midjourney,Midjourney,Standard,30,N/A,Fast + Relax,15 Fast hours + Unlimited Relax
+Midjourney,Midjourney,Pro,60,N/A,Fast + Relax + Stealth,30 Fast hours + Stealth mode
+n8n,n8n,Community Self-Host,8,VPS disk,Unlimited executions,Typical $5-$12/mo VPS estimate
+n8n,n8n,Cloud Starter,22,Managed,"2,500 executions/mo",Approx. EUR 20/mo managed
+n8n,n8n,Cloud Pro,55,Managed,"10,000 executions/mo",Approx. EUR 50/mo managed
