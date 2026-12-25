@@ -1,20 +1,42 @@
 provider,product,tier,monthly_usd,storage,quota_model,billing_note
 OpenAI,ChatGPT,Free,0,N/A,Rolling cap,Baseline access with strict rate limits
-OpenAI,ChatGPT,Plus,20,N/A,Rolling multi-hour cap,Core daily driver
+OpenAI,ChatGPT,Go,8,N/A,Expanded basic rolling cap,Regional entry tier; higher text limit than Free
+OpenAI,ChatGPT,Plus,20,N/A,Rolling multi-hour cap,Core daily driver with voice and data analysis
 OpenAI,ChatGPT,Pro,200,N/A,Near-unrestricted flagship,"Extended reasoning, Deep Research & Codex"
 Anthropic,Claude,Free,0,N/A,Rolling 5-hour window,Light daily testing
-Anthropic,Claude,Pro,20,N/A,5x Free · 5-hour window,$17/mo billed annually
+Anthropic,Claude,Pro,20,N/A,5x Free · 5-hour window,$17/mo billed annually; includes starter Claude Code
 Anthropic,Claude,Max 5x,100,N/A,5x Pro · 5-hour window,Includes Claude Code priority capacity
-Anthropic,Claude,Max 20x,200,N/A,20x Pro · 5-hour window,Heavy Claude Code & agentic sessions
+Anthropic,Claude,Max 20x,200,N/A,20x Pro · 5-hour window,Heavy Claude Code & multi-repo agentic sessions
+Anthropic,Claude Code,CLI / Included,0,N/A,Plan-bundled or pay-per-token API,Included in Claude Pro/Max or billed via Anthropic Console API
 Google,Google AI / Antigravity,Starter (Free),0,15 GB,Weekly reset,Weekly baseline coding limit
-Google,Google AI / Antigravity,Google AI Pro,19.99,2 TB,5-hour rolling (standard),Official retail Google One tier
-Google,Google AI / Antigravity,Google AI Ultra,249.99,30 TB,"Highest 5-hour IDE cap (isolated) + 25,000 Flow credits/mo (shared Family)",$124.99/mo launch offer first 3 months (verify at checkout)
-Anysphere,Cursor,Pro,20,N/A,Fast requests + usage credits,"Multi-model IDE (Claude, GPT, Gemini)"
-GitHub,Copilot,Pro,10,N/A,Monthly premium requests,"VS Code, JetBrains & PR integration"
-GitHub,Copilot,Pro+,39,N/A,Monthly premium requests,Higher premium request allowance
+Google,Google AI / Antigravity,Google AI Pro,19.99,2 TB,5-hour rolling (standard),Official retail Google One tier with Gemini & Antigravity
+Google,Google AI / Antigravity,Google AI Ultra,249.99,30 TB,"Highest 5-hour Antigravity IDE cap (isolated per account) + 25,000 Flow credits/mo (shared Family)",$124.99/mo launch offer first 3 months (verify at checkout)
+Anysphere,Cursor,Hobby (Free),0,N/A,Limited completions & starter agent cap,Entry evaluation tier
+Anysphere,Cursor,Pro,20,N/A,Unlimited Tab + $20 monthly usage pool,"Multi-model IDE (Claude, GPT, Gemini)"
+Anysphere,Cursor,Pro+,60,N/A,3x Pro monthly usage pool,Higher frontier model allowance for daily agents
+Anysphere,Cursor,Ultra,200,N/A,20x Pro monthly usage pool,Heavy multi-million-token agentic coding
+Anysphere,Cursor,Teams,40,N/A,Per-seat team usage pool + admin controls,"Billed per user/month; centralized billing & privacy mode"
+GitHub,Copilot,Free,0,N/A,"2,000 completions/mo + starter chat",Baseline editor evaluation
+GitHub,Copilot,Pro,10,N/A,Unlimited completions + monthly AI credits,$100/yr annual option; VS Code & JetBrains
+GitHub,Copilot,Pro+,39,N/A,Unlimited completions + expanded AI credits,Higher frontier model allowance
+Perplexity,Perplexity,Free,0,N/A,Limited Pro searches/day,Standard web search synthesis
+Perplexity,Perplexity,Pro,20,N/A,Expanded daily Pro searches & file uploads,$200/yr annual option; multi-model research routing
+ElevenLabs,ElevenLabs,Free,0,N/A,"10,000 credits/mo (~10 min TTS)",Personal non-commercial testing only
+ElevenLabs,ElevenLabs,Starter,5,N/A,"30,000 credits/mo (~30 min TTS)",$5/mo billed annually ($6/mo monthly); commercial license
+ElevenLabs,ElevenLabs,Creator,22,N/A,"121,000 credits/mo (~121 min TTS)",$18.33/mo annual; adds professional voice cloning
+ElevenLabs,ElevenLabs,Pro,99,N/A,"600,000 credits/mo (~600 min TTS)",$82.50/mo annual; 192 kbps audio & lower overages
 Midjourney,Midjourney,Basic,10,N/A,Fast hours (no Relax),3.3 Fast GPU hours/mo
 Midjourney,Midjourney,Standard,30,N/A,Fast + Relax,15 Fast hours + Unlimited Relax
 Midjourney,Midjourney,Pro,60,N/A,Fast + Relax + Stealth,30 Fast hours + Stealth mode
+Midjourney,Midjourney,Mega,120,N/A,Fast + Relax + Stealth,60 Fast hours + Stealth mode
 n8n,n8n,Community Self-Host,8,VPS disk,Unlimited executions,Typical $5-$12/mo VPS estimate
 n8n,n8n,Cloud Starter,22,Managed,"2,500 executions/mo",Approx. EUR 20/mo managed
 n8n,n8n,Cloud Pro,55,Managed,"10,000 executions/mo",Approx. EUR 50/mo managed
+Runway,Runway,Free,0,N/A,125 one-time credits,Watermarked exports for initial evaluation
+Runway,Runway,Standard,15,N/A,625 credits/mo,$12/mo annual ($144/yr); credits expire monthly
+Runway,Runway,Pro,35,N/A,"2,250 credits/mo",$28/mo annual ($336/yr); more parallel slots
+Runway,Runway,Max,95,N/A,"9,500 credits/mo",$76/mo annual ($912/yr); 1-month credit rollover
+Kling AI,Kling AI,Basic (Free),0,N/A,~66 daily login credits (expire daily),Watermarked personal-use testing
+Kling AI,Kling AI,Standard,10,N/A,660 credits/mo,Watermark-free commercial exports
+Kling AI,Kling AI,Pro,37,N/A,"3,000 credits/mo",Priority queue for weekly video production
+Kling AI,Kling AI,Premier,92,N/A,"8,000 credits/mo",High-volume multi-shot creator pool
