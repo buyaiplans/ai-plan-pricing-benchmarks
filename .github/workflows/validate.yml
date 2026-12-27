@@ -1,22 +1,27 @@
-name: Validate Pricing Dataset
+name: Validate Benchmarks & CLI
 
 on:
   push:
-    branches: [main]
+    branches: ["main"]
+    tags: ["v*"]
   pull_request:
-    branches: [main]
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Validate dataset parity and hygiene
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate JSON/CSV parity and hygiene
         run: python validate_dataset.py
+      - name: Run Python CLI unit tests
+        run: |
+          pip install pytest
+          PYTHONPATH=src pytest -q -k "not live_github_raw"
+      - name: Run Node.js CLI unit tests
+        run: node --test tests_node/cli.test.js

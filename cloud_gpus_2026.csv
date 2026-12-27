@@ -1,0 +1,19 @@
+sku_id,provider,tier_type,gpu_model,arch,vram_gb,mem_bw_tbps,bf16_tflops,hourly_usd,colab_ccu_per_hr,interconnect,notes
+runpod-h200-sxm-141gb,RunPod,Secure Cloud,NVIDIA H200 SXM,Hopper,141,4.8,989.0,3.59,,SXM5 / NVLink 900GB/s,Single-GPU 70B FP16 or 70B FP8 + 128K KV cache without TP=2 split
+lambda-h200-sxm-141gb,Lambda,On-Demand,NVIDIA H200 SXM,Hopper,141,4.8,989.0,3.79,,SXM5 / NVLink 900GB/s,Enterprise on-demand HBM3e instance
+vast-h200-sxm-141gb,Vast.ai,Verified Datacenter,NVIDIA H200 SXM,Hopper,141,4.8,989.0,2.89,,SXM5,Marketplace datacenter tier; verify host uptime >=99.5%
+runpod-h100-sxm5-80gb,RunPod,Secure Cloud,NVIDIA H100 SXM5,Hopper,80,3.35,989.0,2.69,,SXM5 / NVLink 900GB/s,3.35 TB/s HBM3 high-throughput FP8/BF16 training & vLLM serving
+lambda-h100-sxm5-80gb,Lambda,On-Demand,NVIDIA H100 SXM5,Hopper,80,3.35,989.0,2.99,,SXM5 / NVLink 900GB/s,Dedicated cloud cluster node
+vast-h100-sxm5-80gb,Vast.ai,Verified Datacenter,NVIDIA H100 SXM5,Hopper,80,3.35,989.0,1.95,,SXM5,Lowest $/TFLOP Hopper SXM5 option for batch jobs
+runpod-h100-pcie-80gb,RunPod,Secure Cloud,NVIDIA H100 PCIe,Hopper,80,2.0,756.0,2.39,,PCIe Gen5 x16,2.0 TB/s HBM2e; lower decode bandwidth than SXM5
+lambda-h100-pcie-80gb,Lambda,On-Demand,NVIDIA H100 PCIe,Hopper,80,2.0,756.0,2.49,,PCIe Gen5 x16,Single-card inference & QLoRA fine-tuning
+modal-h100-serverless-80gb,Modal,Serverless Per-Second,NVIDIA H100,Hopper,80,3.35,989.0,3.95,,Serverless Container,Billed per active second ($0.001097/s); wins when utilization <65%
+runpod-a100-sxm4-80gb,RunPod,Secure Cloud,NVIDIA A100 SXM4,Ampere,80,2.04,312.0,1.64,,SXM4 / NVLink 600GB/s,80GB HBM2e workhorse for 70B INT4/AWQ & LoRA
+vast-a100-sxm4-80gb,Vast.ai,Verified Datacenter,NVIDIA A100 SXM4,Ampere,80,2.04,312.0,1.19,,SXM4,High VRAM/USD ratio for memory-bound inference
+colab-a100-80gb-ccu,Google Colab,CCU Pool (PayGo $10/100 CCU),NVIDIA A100 80GB,Ampere,80,2.04,312.0,1.48,14.8,Managed Notebook VM,500 CCU Pro+ ($49.99/mo) yields ~33.8 hrs before $0.10/CCU top-ups
+colab-a100-40gb-ccu,Google Colab,CCU Pool (PayGo $10/100 CCU),NVIDIA A100 40GB,Ampere,40,1.55,312.0,1.18,11.8,Managed Notebook VM,500 CCU Pro+ yields ~42.3 hrs interactive notebook runtime
+runpod-l40s-48gb,RunPod,Secure Cloud,NVIDIA L40S,Ada,48,0.86,362.0,0.86,,PCIe Gen4 x16,Strong FP8/BF16 compute for 32B models & Diffusion/Flux pipelines
+runpod-rtx5090-32gb,RunPod,Secure Cloud,NVIDIA GeForce RTX 5090,Blackwell,32,1.79,419.0,0.89,,PCIe Gen5 x16,1.79 TB/s GDDR7; fast single-stream 32B Q4/Q6 GGUF decode
+runpod-l4-24gb,RunPod,Secure Cloud,NVIDIA L4,Ada,24,0.3,121.0,0.44,,PCIe Gen4,Low-power 24GB inference for 8B-14B & Whisper/embeddings
+colab-l4-24gb-ccu,Google Colab,CCU Pool (PayGo $10/100 CCU),NVIDIA L4,Ada,24,0.3,121.0,0.21,2.1,Managed Notebook VM,500 CCU Pro+ ($49.99/mo) stretches to ~238 hrs on L4
+vast-rtx4090-24gb,Vast.ai,Verified Community,NVIDIA GeForce RTX 4090,Ada,24,1.01,165.0,0.29,,PCIe Gen4,Best $/hr for 8B-14B QLoRA & SDXL/Flux batch generation

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-compute-cost-bench"
+version = "2026.12.2"
+description = "Open-source CLI and verified benchmark dataset (59 AI plans & Cloud GPUs: H100, H200, A100, L4, Colab CCU, RunPod, Vast.ai, Lambda) for modeling API vs flat-subscription break-even and VRAM economics."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "Marcus Vance", email = "support@buyaiplans.com" }
+]
+keywords = [
+  "ai-benchmarks",
+  "cloud-gpu",
+  "h100",
+  "h200",
+  "colab",
+  "llm-pricing",
+  "finops",
+  "token-calculator"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: System :: Benchmark"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/buyaiplans/ai-plan-pricing-benchmarks"
+Repository = "https://github.com/buyaiplans/ai-plan-pricing-benchmarks"
+Calculator = "https://buyaiplans.com/tools/ai-plan-cost-calculator"
+Issues = "https://github.com/buyaiplans/ai-plan-pricing-benchmarks/issues"
+
+[project.scripts]
+ai-cost-bench = "ai_compute_cost_bench.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_compute_cost_bench = ["data/*.json", "data/*.csv"]

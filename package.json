@@ -1,0 +1,43 @@
+{
+  "name": "ai-compute-cost-bench",
+  "version": "2026.12.2",
+  "description": "Zero-dependency CLI & verified benchmark dataset (59 AI coding subscriptions & Cloud GPUs: H100, H200, A100, L4, Colab CCU, RunPod, Vast.ai, Lambda) for VRAM & token break-even modeling.",
+  "license": "MIT",
+  "author": "Marcus Vance <support@buyaiplans.com>",
+  "homepage": "https://github.com/buyaiplans/ai-plan-pricing-benchmarks",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/buyaiplans/ai-plan-pricing-benchmarks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/buyaiplans/ai-plan-pricing-benchmarks/issues"
+  },
+  "type": "commonjs",
+  "main": "lib/index.js",
+  "bin": {
+    "ai-cost-bench": "bin/ai-cost-bench.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "src/ai_compute_cost_bench/data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests_node/cli.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-pricing",
+    "cloud-gpu",
+    "h100",
+    "h200",
+    "colab-ccu",
+    "llm-benchmarks",
+    "finops",
+    "break-even"
+  ]
+}
